@@ -23,7 +23,7 @@ on:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: am-github-runner
 
     strategy:
       matrix:
